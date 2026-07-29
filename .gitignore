@@ -1,0 +1,13 @@
+.devcontainer
+.vscode
+
+__pycache__/
+
+venv
+
+.env
+
+*.csv
+*.db
+*.jpg
+*.pkl

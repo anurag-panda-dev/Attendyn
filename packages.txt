@@ -1,0 +1,14 @@
+libgl1-mesa-glx
+libglib2.0-0
+libsm6
+libxrender1
+libxext6
+cmake
+libopenblas-dev
+liblapack-dev
+libx11-dev
+libgtk-3-dev
+libboost-python-dev
+libopenblas-dev
+liblapack-dev
+libx11-dev
